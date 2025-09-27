@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atelier Silhouette — Silhouettes voitures sport en métal</title>
+  <meta name="description" content="Silhouettes de voitures sport découpées et finies à la main en métal. Boutique française — livraison Europe." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Atelier Silhouette</a>
+      <nav class="nav">
+        <a href="#produits">Produits</a>
+        <a href="#avantages">Pourquoi nous</a>
+        <a href="#livraison">Livraison</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="cartBtn" class="cart-btn" aria-label="Voir panier">🛒 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Silhouettes de voitures sport en métal — artisanales</h1>
+          <p>Pièces décoratives robustes, finitions brossées ou couleur époxy, idéales pour mur, étagère ou cadeau.</p>
+          <a href="#produits" class="btn">Voir les modèles</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="produits" class="container produits">
+      <h2>Nos modèles</h2>
+      <div id="productsGrid" class="grid"></div>
+    </section>
+
+    <section id="avantages" class="container avantages">
+      <h2>Pourquoi choisir Atelier Silhouette ?</h2>
+      <ul>
+        <li><strong>Finition artisanale</strong> : ponçage et vernis par nos soins.</li>
+        <li><strong>Matières</strong> : acier Corten, acier inoxydable, aluminium léger.</li>
+        <li><strong>Personnalisable</strong> : couleur, base, dimensions sur demande.</li>
+      </ul>
+    </section>
+
+    <section id="livraison" class="container livraison">
+      <h2>Livraison & retours</h2>
+      <p>Livraison standard en Europe 5–8 jours ouvrés. Retours acceptés sous 14 jours si non endommagé.</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>Pour commandes personnalisées, écris-nous : <a href="mailto:contact@atelier-silhouette.example">contact@atelier-silhouette.example</a></p>
+    </section>
+  </main>
+
+  <!-- Cart modal -->
+  <div id="cartModal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button id="closeCart" class="modal-close" aria-label="Fermer le panier">×</button>
+      <h3>Panier</h3>
+      <div id="cartItems"></div>
+      <div class="cart-summary">
+        <div>Total : <strong id="cartTotal">0,00 €</strong></div>
+        <button id="checkoutBtn" class="btn primary">Passer commande</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product quickview modal -->
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button id="closeProduct" class="modal-close" aria-label="Fermer">×</button>
+      <div id="productView"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer container">
+    <div>
+      <strong>Atelier Silhouette</strong><br>
+      SIRET: 000 000 000 – France<br>
+      <a href="#">Mentions légales</a> • <a href="#">CGV</a>
+    </div>
+    <div>© <span id="year"></span> Atelier Silhouette</div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
